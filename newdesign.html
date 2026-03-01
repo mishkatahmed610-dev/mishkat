@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Adam Odri | AAA Unity Game Developer</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&amp;family=JetBrains+Mono:wght@400;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "obsidian": "#0A0A0A",
+                        "ghost-white": "#F8F8FF",
+                        "cyber-lime": "#CCFF00",
+                        "charcoal-dark": "#141414",
+                    },
+                    fontFamily: {
+                        "display": ["Inter", "sans-serif"],
+                        "mono": ["JetBrains Mono", "monospace"]
+                    }
+                },
+            },
+        }
+    </script>
+<style type="text/tailwindcss">
+        @layer base {
+            body {
+                @apply bg-obsidian text-ghost-white font-display antialiased;
+            }
+        }
+        .noise-overlay {
+            background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noiseFilter'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.65' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noiseFilter)'/%3E%3C/svg%3E");
+            opacity: 0.1;
+        }
+        .cyber-glow {
+            box-shadow: 0 0 20px rgba(204, 255, 0, 0.15);
+            border: 1px solid rgba(204, 255, 0, 0.3);
+        }
+        .glass-card {
+            background: rgba(255, 255, 255, 0.03);
+            backdrop-filter: blur(12px);
+            border: 1px solid rgba(255, 255, 255, 0.08);
+        }
+        .marquee-container {
+            mask-image: linear-gradient(to right, transparent, black 15%, black 85%, transparent);
+        }
+    </style>
+</head>
+<body class="relative">
+<div class="fixed inset-0 pointer-events-none noise-overlay z-0"></div>
+<div class="relative z-10 flex min-h-screen w-full flex-col">
+<header class="flex items-center justify-between px-6 lg:px-20 py-6 sticky top-0 bg-obsidian/80 backdrop-blur-md z-50">
+<div class="flex items-center gap-3">
+<div class="size-10 flex items-center justify-center bg-cyber-lime text-obsidian rounded-sm">
+<span class="material-symbols-outlined font-bold">sdk</span>
+</div>
+<h2 class="font-mono text-xl font-extrabold tracking-tighter">ADAM ODRI</h2>
+</div>
+<nav class="hidden md:flex items-center gap-10">
+<a class="text-xs font-bold font-mono tracking-widest hover:text-cyber-lime transition-colors" href="#">PROJECTS</a>
+<a class="text-xs font-bold font-mono tracking-widest hover:text-cyber-lime transition-colors" href="#">EXPERIENCE</a>
+<a class="text-xs font-bold font-mono tracking-widest hover:text-cyber-lime transition-colors" href="#">STACK</a>
+<button class="bg-cyber-lime text-obsidian px-6 py-2 text-xs font-black font-mono tracking-tighter hover:brightness-110 transition-all uppercase">
+                    Connect
+                </button>
+</nav>
+</header>
+<main class="flex flex-col items-center">
+<section class="max-w-[1400px] w-full px-6 lg:px-20 py-16 lg:py-24 grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+<div class="lg:col-span-7 flex flex-col gap-10">
+<div class="space-y-4">
+<div class="inline-flex items-center gap-2 px-3 py-1 bg-cyber-lime/10 border border-cyber-lime/20 rounded-full">
+<span class="relative flex h-2 w-2">
+<span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-cyber-lime opacity-75"></span>
+<span class="relative inline-flex rounded-full h-2 w-2 bg-cyber-lime"></span>
+</span>
+<span class="text-[10px] font-mono font-bold text-cyber-lime tracking-widest uppercase">Available for AAA Roles</span>
+</div>
+<h1 class="font-mono text-5xl lg:text-8xl font-black leading-none tracking-tighter">
+                            ADAM ODRI<br/>
+<span class="text-transparent" style="-webkit-text-stroke: 1px #F8F8FF;">GAME DEV</span>
+</h1>
+</div>
+<div class="max-w-xl p-6 border-l-2 border-cyber-lime bg-charcoal-dark/50">
+<p class="font-mono text-sm leading-relaxed text-ghost-white/80">
+<span class="text-cyber-lime"># INFO_BLOCK</span><br/>
+                            Age: 22 years old<br/>
+                            Location: Serbia, Europe<br/>
+                            Experience: 7+ years specialized Unity development<br/>
+                            Specialization: Physics-driven gameplay &amp; Immersive environments
+                        </p>
+</div>
+<div class="flex flex-wrap gap-4">
+<button class="h-16 px-10 bg-cyber-lime text-obsidian font-mono font-black text-sm tracking-tighter flex items-center gap-3 group hover:pr-12 transition-all">
+                            EXPLORE PROJECTS
+                            <span class="material-symbols-outlined transition-transform group-hover:translate-x-1">arrow_forward</span>
+</button>
+</div>
+</div>
+<div class="lg:col-span-5 relative">
+<div class="aspect-square lg:aspect-[4/5] rounded-lg overflow-hidden cyber-glow relative group">
+<div class="absolute inset-0 bg-gradient-to-t from-obsidian via-transparent to-transparent z-10"></div>
+<div class="w-full h-full bg-cover bg-center transition-transform duration-700 group-hover:scale-110" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuDNRjdG8PBOlNzGcd9lVhQU_7eF9Mgr0l7vdcltrVX7FQGuW4Cfp4f1uxO96ZplPltzjtsT3wHyRYSHulWIpMKD1HaOBL8M-erd2p9id8wCZAZkHLhjz5gn8iEWgDkhUGIvFpE1_h7fJqXuJEEaMwHoNBNO2KLzOf4P-DxFOz5YmB1_JjdIopqawRdKtwjgpoA48YlLI39FLLDwl1opn5A8FaTRoxVD1VUDCM_Psn4xmptXCHJnpPMd3nyF4CNBsdK6gOjDE6GC7xWe')"></div>
+<div class="absolute inset-0 flex items-center justify-center z-20">
+<button class="size-20 rounded-full bg-cyber-lime text-obsidian flex items-center justify-center hover:scale-110 transition-transform">
+<span class="material-symbols-outlined text-4xl font-bold">play_arrow</span>
+</button>
+</div>
+<div class="absolute bottom-6 left-6 z-20">
+<p class="font-mono text-[10px] font-bold text-cyber-lime mb-1 uppercase tracking-widest">Showreel 24.1</p>
+<h3 class="font-mono font-bold text-lg">CINEMATIC PORTFOLIO</h3>
+</div>
+</div>
+</div>
+</section>
+<section class="max-w-[1400px] w-full px-6 lg:px-20 pb-24">
+<div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+<div class="glass-card p-8 group hover:border-cyber-lime/40 transition-all">
+<span class="material-symbols-outlined text-cyber-lime text-4xl mb-6">stars</span>
+<h4 class="font-mono text-4xl font-black mb-1">30+</h4>
+<p class="font-mono text-[10px] font-bold text-ghost-white/50 uppercase tracking-[0.2em]">5-Star Ratings</p>
+</div>
+<div class="glass-card p-8 group hover:border-cyber-lime/40 transition-all">
+<span class="material-symbols-outlined text-cyber-lime text-4xl mb-6">handshake</span>
+<h4 class="font-mono text-4xl font-black mb-1">99%</h4>
+<p class="font-mono text-[10px] font-bold text-ghost-white/50 uppercase tracking-[0.2em]">Customer Satisfaction</p>
+</div>
+<div class="glass-card p-8 group hover:border-cyber-lime/40 transition-all">
+<span class="material-symbols-outlined text-cyber-lime text-4xl mb-6">terminal</span>
+<h4 class="font-mono text-4xl font-black mb-1">7 Years</h4>
+<p class="font-mono text-[10px] font-bold text-ghost-white/50 uppercase tracking-[0.2em]">Game Dev Experience</p>
+</div>
+</div>
+</section>
+<section class="w-full overflow-hidden pb-32">
+<div class="px-6 lg:px-20 mb-8">
+<h3 class="font-mono text-xs font-bold text-ghost-white/40 tracking-[0.3em] uppercase">Trusted by Global Clients</h3>
+</div>
+<div class="marquee-container flex gap-6 px-10">
+<div class="flex gap-6 animate-marquee shrink-0">
+<div class="glass-card p-6 w-[350px]">
+<div class="flex justify-between items-start mb-4">
+<div class="flex text-cyber-lime">
+<span class="material-symbols-outlined text-sm">star</span>
+<span class="material-symbols-outlined text-sm">star</span>
+<span class="material-symbols-outlined text-sm">star</span>
+<span class="material-symbols-outlined text-sm">star</span>
+<span class="material-symbols-outlined text-sm">star</span>
+</div>
+<span class="text-lg">🇺🇸</span>
+</div>
+<p class="text-sm italic text-ghost-white/70 mb-4">"Adam delivered a highly complex physics system ahead of schedule. Truly a master of Unity."</p>
+<p class="font-mono text-[10px] font-bold uppercase tracking-widest text-cyber-lime">— Senior Producer</p>
+</div>
+<div class="glass-card p-6 w-[350px]">
+<div class="flex justify-between items-start mb-4">
+<div class="flex text-cyber-lime">
+<span class="material-symbols-outlined text-sm">star</span>
+<span class="material-symbols-outlined text-sm">star</span>
+<span class="material-symbols-outlined text-sm">star</span>
+<span class="material-symbols-outlined text-sm">star</span>
+<span class="material-symbols-outlined text-sm">star</span>
+</div>
+<span class="text-lg">🇬🇧</span>
+</div>
+<p class="text-sm italic text-ghost-white/70 mb-4">"Exceptional eye for detail and performance optimization. One of the best developers I've worked with."</p>
+<p class="font-mono text-[10px] font-bold uppercase tracking-widest text-cyber-lime">— Studio Lead</p>
+</div>
+<div class="glass-card p-6 w-[350px]">
+<div class="flex justify-between items-start mb-4">
+<div class="flex text-cyber-lime">
+<span class="material-symbols-outlined text-sm">star</span>
+<span class="material-symbols-outlined text-sm">star</span>
+<span class="material-symbols-outlined text-sm">star</span>
+<span class="material-symbols-outlined text-sm">star</span>
+<span class="material-symbols-outlined text-sm">star</span>
+</div>
+<span class="text-lg">🇨🇦</span>
+</div>
+<p class="text-sm italic text-ghost-white/70 mb-4">"The Reddit community went wild over the mechanics Adam built for us. Viral success thanks to his skill."</p>
+<p class="font-mono text-[10px] font-bold uppercase tracking-widest text-cyber-lime">— Creative Director</p>
+</div>
+</div>
+</div>
+</section>
+<section class="w-full bg-charcoal-dark/30 py-32 border-y border-white/5">
+<div class="max-w-[1400px] mx-auto px-6 lg:px-20">
+<div class="mb-16">
+<span class="font-mono text-cyber-lime text-sm font-bold tracking-[0.4em] uppercase">Highlighted Work</span>
+<h2 class="font-mono text-5xl lg:text-7xl font-black mt-4 tracking-tighter">CASE STUDY:<br/>WALK THE DOG RALLY</h2>
+</div>
+<div class="grid grid-cols-1 lg:grid-cols-2 gap-20">
+<div class="flex flex-col gap-10">
+<div class="space-y-6">
+<p class="text-xl leading-relaxed text-ghost-white/80">
+                                    A viral high-fidelity physics-driven racing simulator featuring unique procedural dog-walker mechanics. 
+                                    Developed to push the limits of Unity's HDRP and custom physics integration.
+                                </p>
+<div class="glass-card p-8 border-l-4 border-l-cyber-lime">
+<h4 class="font-mono text-xs font-black text-cyber-lime tracking-widest uppercase mb-4">MY ROLE</h4>
+<p class="font-mono text-sm leading-relaxed">
+                                        Solo Developer: Architecture, C# Physics Engine, HLSL Shader Development, Environment Art, and Gameplay Systems.
+                                    </p>
+</div>
+</div>
+<div class="flex flex-wrap gap-3">
+<span class="px-4 py-2 bg-white/5 border border-white/10 font-mono text-[10px] font-bold">UNITY HDRP</span>
+<span class="px-4 py-2 bg-white/5 border border-white/10 font-mono text-[10px] font-bold">C# CORE</span>
+<span class="px-4 py-2 bg-white/5 border border-white/10 font-mono text-[10px] font-bold">PHYSICS.DLL</span>
+<span class="px-4 py-2 bg-white/5 border border-white/10 font-mono text-[10px] font-bold">SHADERS</span>
+</div>
+</div>
+<div class="relative">
+<div class="bg-[#1A1A1B] border border-[#343536] rounded-xl overflow-hidden shadow-2xl">
+<div class="flex items-center gap-2 p-3 bg-[#1A1A1B]">
+<div class="size-6 bg-orange-600 rounded-full flex items-center justify-center text-[10px] font-bold">r/</div>
+<span class="text-[12px] font-bold">r/Unity3D</span>
+<span class="text-[12px] text-gray-400">• Posted by u/AdamOdri</span>
+<span class="ml-auto flex items-center gap-1 text-[12px] bg-cyber-lime/10 text-cyber-lime px-2 py-0.5 rounded border border-cyber-lime/20">
+<span class="material-symbols-outlined text-sm">trending_up</span>
+                                        Viral
+                                    </span>
+</div>
+<div class="p-3">
+<h4 class="text-lg font-bold mb-3">Top 2 in Unity: "I built a realistic leash physics engine for my rally game..."</h4>
+<div class="aspect-video w-full rounded bg-obsidian overflow-hidden border border-white/5 mb-4 group cursor-pointer relative">
+<div class="absolute inset-0 bg-cyber-lime/10 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center">
+<span class="bg-obsidian text-cyber-lime px-4 py-2 font-mono text-xs font-bold border border-cyber-lime">PLAY DEMO</span>
+</div>
+<div class="w-full h-full bg-cover bg-center" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuC5sWYv7fNoEHgm-Fl7PRCj2_PV8DQT3UqMbnqKEw0zR36aMeiXRHAcmAb9moUjjqzsZGqwoxkQRgUKbbGPCZuHWo50XO8MDrDEyUEkk0V6NJoS583v1bTtfjo07hfneXmmcwI-4LWLu-FtWF3rPsy7MA7Ry8qze6HsS3bz9KqZuI2p3xilWonNBDyh0Vr4RYX4IkC8-4tnhjAvdGBPMpuPv3gImpMrlGDwgYinJYZZfzCJIFShK9vV31eQx-cy9RwpLj44_OvnmPRh')"></div>
+</div>
+<div class="flex items-center gap-6 border-t border-[#343536] pt-4">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-xl text-gray-400">arrow_upward</span>
+<span class="text-xs font-bold uppercase">42.5k Upvotes</span>
+</div>
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-xl text-gray-400">chat_bubble</span>
+<span class="text-xs font-bold uppercase">1.2k Comments</span>
+</div>
+<button class="ml-auto bg-white/10 hover:bg-white/20 px-4 py-2 rounded text-[10px] font-bold font-mono tracking-widest transition-colors flex items-center gap-2">
+                                            VIEW ON REDDIT
+                                            <span class="material-symbols-outlined text-xs">open_in_new</span>
+</button>
+</div>
+</div>
+</div>
+<div class="absolute -inset-4 bg-cyber-lime/5 blur-3xl rounded-full -z-10"></div>
+</div>
+</div>
+</div>
+</section>
+</main>
+<footer class="max-w-[1400px] w-full mx-auto px-6 lg:px-20 py-16 border-t border-white/5 flex flex-col md:flex-row justify-between items-center gap-8 text-ghost-white/30 font-mono text-[10px] tracking-widest">
+<p>© 2024 ADAM ODRI | SENIOR UNITY DEVELOPER</p>
+<div class="flex gap-10">
+<a class="hover:text-cyber-lime transition-colors" href="#">LINKEDIN</a>
+<a class="hover:text-cyber-lime transition-colors" href="#">GITHUB</a>
+<a class="hover:text-cyber-lime transition-colors" href="#">YOUTUBE</a>
+</div>
+</footer>
+</div>
+
+</body></html>
